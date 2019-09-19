@@ -1,1 +1,1 @@
-Welcome to the WebhookAzureFuncTutorial wiki!
+Welcome to the WebhookAzureFuncTutorial
